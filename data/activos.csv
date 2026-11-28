@@ -1,0 +1,6 @@
+id,tipo,hostname,direccion_ip,sistema_operativo,ubicacion,descripcion
+SRV-12,Servidor,srv12-app,10.0.4.12,Linux,Centro de datos principal,Servidor de aplicaciones
+SRV-07,Servidor,srv07-fs,10.0.4.07,Windows Server,Centro de datos principal,Servidor de archivos
+SRV-03,Servidor,srv03-bill,10.0.4.03,Linux,Centro de datos principal,Servidor de facturación y bases de datos
+SW-CORE-02,Equipo de red,sw-core-02,10.0.1.2,Cisco IOS,Rack A1,Switch principal
+RT-EDGE-01,Equipo de red,rt-edge-01,10.0.1.1,Cisco IOS-XE,Rack A1,Router de borde

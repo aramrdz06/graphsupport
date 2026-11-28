@@ -1,0 +1,5 @@
+id,nombre,codigo_de_alerta,severidad
+SIN-01,Timeout de conexión,NET-101,Alta
+SIN-02,Pérdida de paquetes,NET-104,Media
+SIN-03,Alto uso de disco,DSK-201,Alta
+SIN-04,Servicio no responde,SVC-301,Alta

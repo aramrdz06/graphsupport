@@ -1,0 +1,4 @@
+id,nombre,categoria,impacto
+FAL-01,Pérdida de conectividad,Red,Alto
+FAL-02,Disco lleno,Almacenamiento,Alto
+FAL-03,Servicio detenido,Aplicación,Alto

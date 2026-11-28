@@ -1,0 +1,12 @@
+id,fecha_apertura,fecha_cierre,prioridad,estado,descripcion
+INC-2041,2026-03-14,2026-03-15,Alta,Cerrado,"Sin acceso a SRV-12, timeout en conexiones"
+INC-2063,2026-04-11,2026-04-11,Media,Cerrado,"Intermitencia y timeout en conexiones a SRV-12"
+INC-2087,2026-05-02,2026-05-02,Media,Cerrado,"Latencia alta y pérdida de paquetes en SRV-12"
+INC-2102,2026-05-20,2026-05-21,Alta,Cerrado,"Disco lleno en SRV-07 por acumulación de registros"
+INC-2115,2026-06-19,2026-06-19,Alta,Cerrado,"Pérdida de paquetes y sin respuesta de SRV-12"
+INC-2124,2026-07-03,2026-07-03,Media,Cerrado,"Disco lleno en SRV-07, alto uso de disco sin espacio"
+INC-2133,2026-07-22,2026-07-22, alta,Cerrado,"Disco lleno en SRV-03 por acumulación de registros en partición"
+INC-2140,2026-08-05,2026-08-05,Alta,Cerrado,"El sistema de facturación en SRV-03 no funciona, servicio detenido"
+INC-2156,2026-09-17,2026-09-17,Media,Cerrado,"El sistema de facturación en SRV-03 caído, servicio no responde"
+INC-2168,2026-09-30,2026-10-01,Crítica,Cerrado,"Pérdida de conectividad total en router de borde RT-EDGE-01"
+INC-2175,2026-11-16,,Alta,En atención,"Timeout de conexión recurrente en servidor SRV-12"

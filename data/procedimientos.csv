@@ -1,0 +1,4 @@
+id,titulo,version,fecha_revision,estado
+PROC-NET-03,Diagnóstico de conectividad en servidores,2.1,2026-01-15,Vigente
+PROC-SRV-11,Mantenimiento de almacenamiento,1.4,2026-02-10,Vigente
+PROC-SVC-05,Recuperación de servicios críticos,1.0,2026-03-01,Vigente
